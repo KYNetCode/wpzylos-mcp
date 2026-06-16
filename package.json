@@ -1,0 +1,32 @@
+{
+  "name": "wpzylos-mcp",
+  "version": "1.0.0",
+  "description": "WPZylos Framework MCP Server — Intelligent context layer for AI-powered WordPress plugin development",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "wpzylos-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "inspect": "npx @anthropic-ai/mcp-inspector node dist/index.js"
+  },
+  "keywords": ["mcp", "wpzylos", "wordpress", "framework", "plugin-development", "woocommerce", "ai"],
+  "author": "WPDigger Studio",
+  "license": "GPL-2.0-or-later",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "fast-glob": "^3.3.3",
+    "zod": "^3.24.4"
+  },
+  "optionalDependencies": {
+    "mcp-wordpress": "^3.3.0",
+    "@woosa/mcp-server": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}
